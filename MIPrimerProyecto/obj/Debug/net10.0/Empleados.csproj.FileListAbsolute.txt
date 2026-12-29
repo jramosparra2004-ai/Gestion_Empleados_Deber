@@ -1,0 +1,16 @@
+C:\Users\PERSONAL\source\repos\MIPrimerProyecto\MIPrimerProyecto\bin\Debug\net10.0\Empleados.exe
+C:\Users\PERSONAL\source\repos\MIPrimerProyecto\MIPrimerProyecto\bin\Debug\net10.0\Empleados.deps.json
+C:\Users\PERSONAL\source\repos\MIPrimerProyecto\MIPrimerProyecto\bin\Debug\net10.0\Empleados.runtimeconfig.json
+C:\Users\PERSONAL\source\repos\MIPrimerProyecto\MIPrimerProyecto\bin\Debug\net10.0\Empleados.runtimeconfig.dev.json
+C:\Users\PERSONAL\source\repos\MIPrimerProyecto\MIPrimerProyecto\bin\Debug\net10.0\Empleados.dll
+C:\Users\PERSONAL\source\repos\MIPrimerProyecto\MIPrimerProyecto\bin\Debug\net10.0\Empleados.pdb
+C:\Users\PERSONAL\source\repos\MIPrimerProyecto\MIPrimerProyecto\obj\Debug\net10.0\Empleados.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PERSONAL\source\repos\MIPrimerProyecto\MIPrimerProyecto\obj\Debug\net10.0\Empleados.AssemblyInfoInputs.cache
+C:\Users\PERSONAL\source\repos\MIPrimerProyecto\MIPrimerProyecto\obj\Debug\net10.0\Empleados.AssemblyInfo.cs
+C:\Users\PERSONAL\source\repos\MIPrimerProyecto\MIPrimerProyecto\obj\Debug\net10.0\Empleados.csproj.CoreCompileInputs.cache
+C:\Users\PERSONAL\source\repos\MIPrimerProyecto\MIPrimerProyecto\obj\Debug\net10.0\Empleados.dll
+C:\Users\PERSONAL\source\repos\MIPrimerProyecto\MIPrimerProyecto\obj\Debug\net10.0\refint\Empleados.dll
+C:\Users\PERSONAL\source\repos\MIPrimerProyecto\MIPrimerProyecto\obj\Debug\net10.0\Empleados.pdb
+C:\Users\PERSONAL\source\repos\MIPrimerProyecto\MIPrimerProyecto\obj\Debug\net10.0\Empleados.genruntimeconfig.cache
+C:\Users\PERSONAL\source\repos\MIPrimerProyecto\MIPrimerProyecto\obj\Debug\net10.0\ref\Empleados.dll
+C:\Users\PERSONAL\source\repos\MIPrimerProyecto\MIPrimerProyecto\obj\Debug\net10.0\Empleados.csproj.Up2Date
